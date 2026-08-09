@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.pkl
+data/raw/
+.env
+*.log
